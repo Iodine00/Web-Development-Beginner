@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Table Page</title>
+        <style>
+            table,th, td, tr{
+                border-width: 1px;
+                border-color: Black;
+                border-style: solid;}
+            
+            caption{
+                text-align: Center;
+                caption-side: bottom;
+
+            
+            }
+            thead{
+              background-color: yellowgreen;
+              color: black;
+            }
+            tbody{
+                background-color: lightgray;
+                color: black;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>First Table in HTML</h3>
+        <table>
+            <caption> Table of Something </caption>
+                <thead>
+                    <tr>
+                        <th> Image</th>
+                        <th> Audio</th>
+                        <th> Video</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                    <td> 
+                        <img src="../new/img/fae3d44a-a5b6-4a2a-bd2a-0cbfa9590214.jpg" width="150" height="150" alt="No image found">
+                    </td>
+                    <td> 
+                        <audio controls= loop>
+                            <source src="../new/audio/is this the end (feat. boyband).mp3" type="audio/mp3">
+                            No music Found.
+                        </audio>
+                    </td>
+                    <td >
+                        <video controls loop width="300" height="175">
+                            <source src="../new/video/Robin Ultimate Song.mp4" type="video/mp4"> No video Found.
+                        </video>
+                    </td>
+                </tr>
+                </tbody>
+        </table>
+        <h3> New Table</h3>
+        <table>
+            <caption> Students' Name</caption>
+           <thead> 
+                <tr> 
+                    <th> Name </th>
+                    <th> Program</th>
+                    <th> Year</th>
+            </tr>
+           </thead>
+          <tbody>
+                <tr> 
+                    <td> FLorenz</td>
+                    <td> BSCpE</td>
+                    <td> 2nd year</td>
+                </tr>
+                <tr>
+                    <td> Daryll</td>
+                    <td> BSCpe</td>
+                    <td> 2nd Year</td>
+            </tr>
+          </tbody>
+        </table>
+ <br>
+        <table>
+            <caption> Grades </caption>
+           <thead>
+                <tr>
+                    <th rowspan="2"> Name </th>
+                    <th colspan="2"> Subject</th>
+                </tr>
+                <tr>
+                    <td> Math</td>
+                    <td> Data Science</td>
+                </tr>
+            </thead>
+           <tbody>
+              <tr>
+                <td> Florenz</td>
+                <td> 99</td>
+                <td> 99</td>
+            </tr>
+           </tbody>
+           <tfoot>
+            <tr>
+                <td colspan="3" > Finals </td>
+            </tr>
+           </tfoot>
+        </table>
+    </body>
+</html>
