@@ -1,0 +1,24 @@
+body{
+    margin: 0;
+}
+
+nav{
+    background-color:pink;
+    padding: 10px;
+    border: 2px solid green;
+    border-radius: 15px;
+    position:fixed;
+    top: 0;
+    right: 250px;
+    /*text-align:center;
+    width: 100%; */
+}
+a{
+    text-decoration: none;
+    margin: 0 5px;
+    font-family: Verdana;
+    transition: 0.4s;
+}
+a:hover{
+    color: rgb(19, 224, 19);
+}

@@ -1,0 +1,50 @@
+/*This is for text appearance*/
+#uppercase{
+    color: hsla(270, 50%, 50%, 0.6);
+    text-transform: uppercase;
+}
+#lowercase{
+    text-transform: lowercase;
+    text-shadow: -5px -2px 3px hsla(0, 93%, 47%, 0.853);
+}
+#capitalize{
+    text-transform: capitalize;
+}
+/*This is for text allignment */
+#right{
+    text-align: right;
+}
+#left{
+    text-align: left;
+}
+#center{
+    text-align: center;
+}
+#justify{
+    text-align: justify;
+    text-align-last: right;
+}
+/*This is for text spacing*/
+#indention{
+    text-indent: 40px;
+}
+#letter-spacing{
+    letter-spacing: 5px;
+}
+#word-spacing{
+    word-spacing: 12px;
+}
+#line-height{
+    line-height: 2em;
+}
+#white-space{
+    white-space: pre; /* nowrap, normal, pre */
+}
+/*Text styles*/
+#font-style{
+    font-size: 44px;
+    font-family: "Libertinus Sans", sans-serif; /*use'' when using text style name with spaces*/
+    font-style: oblique; /*normal, italic, oblique*/
+    font-variant: small-caps; /*normal, small-caps*/
+    font-weight: 600; /*normal, bold, bolder, lighter, 100-900*/
+}

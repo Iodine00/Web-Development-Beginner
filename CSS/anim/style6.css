@@ -1,0 +1,18 @@
+p{
+    background-color: tomato;
+}
+body{
+    /*background-image: url('https://images7.alphacoders.com/983/983491.png');*/
+    background-image: url('bbg.jpg');
+    background-repeat: no-repeat;
+    /* repeat, repeat-x, repeat-y, round, space, no-repeat*/
+    background-attachment: fixed; /*scroll, fixed*/
+    background-position: center center; /*x-size y-size*/
+    background-size: cover; /*contain, cover, auto or  x-size y-size*/
+}
+
+/* short way to code the above
+body{
+ background: url('bbg.jpg') no-repeat fixed center center/ cover;
+}
+*/

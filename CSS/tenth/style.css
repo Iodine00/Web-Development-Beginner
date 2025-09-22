@@ -1,0 +1,35 @@
+p{
+    background-color: pink;
+    display: block; /*full block shit*/
+}
+span{
+    background-color: pink;
+    display: inline; /* cannot edit dimensions*/
+}
+ /* h1{
+    display: none; Display non
+} */
+#inline{
+    display: inline;
+    width: 100px;
+    height: 100px;
+}
+#inline-block{
+    display: inline-block; /* inline but can edit dimensions*/
+    width: 200px;
+    height: 200px
+}
+.container{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(207, 135, 147);
+    margin: 5px;
+    display: inline-block;
+   
+}
+h1{
+    text-align: center;
+}
+#wow{
+    visibility: hidden;
+}

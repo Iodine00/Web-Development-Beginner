@@ -1,0 +1,41 @@
+p{
+    color: red;
+    background-color: yellow;
+    padding: 20px 30px;
+    border: black 4 px solid;
+    width: 100px;
+    transition: width  ease 1s, background-color linear 1s 1s; /*ease linear ease-in ease-out cubic-bazier*/
+}
+p:hover{
+    background-color: rgb(52, 151, 243);
+    color: black;
+    width: 300px;
+   
+}
+p:active{
+    background-color: pink;
+    color: white;
+}
+button{
+    background-color: cyan;
+}
+button:hover{
+    background-color: purple;
+}
+button:active{
+    background-color: black;
+    color: white;
+}
+#disabled:disabled{
+    opacity: 0.9;
+}
+#text:focus{
+    background-color: black;
+    color:pink;
+    border: 10px solid pink;
+}
+input:checked{
+    scale: 2;
+    background-color: aqua;
+}
+

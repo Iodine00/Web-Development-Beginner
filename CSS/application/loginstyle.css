@@ -1,0 +1,103 @@
+body{
+    margin: 0;
+    text-align: center;
+   font-family: arial;
+   margin-top: 10px;
+   background-color: rgba(199, 199, 199, 0.2);
+
+   
+  
+}
+.fb-quote{
+    font-weight: normal;
+    font-size: 20px;
+    margin: 0px;
+}
+.login-bar{
+    margin: 30px auto;
+    border: 1px solid rgb(251, 243, 243);
+    width: 400px;
+    height: 350px;
+    border-radius: 3px;
+    box-shadow: 0 0 1px 2px rgba(199, 199, 199, 0.2);
+    background-color: white;
+}
+.forgot-password{
+    text-decoration: none;
+    font-size: 13px;
+    display: block;
+    position:relative;
+    bottom: 10px;
+
+}
+.forgot-password:hover{
+    text-decoration: underline;
+}
+
+.input{
+    display:block;
+    width: 350px;
+    height: 50px;
+    border: 2px solid rgba(199, 199, 199, 0.3);
+    border-radius: 10px;
+    margin: 15px auto;
+    padding-left: 10px;
+}
+.input:focus{
+    border-color: rgba(85, 85, 255, 0.75);
+    outline: none;
+    caret-color: rgba(85, 85, 255, 0.75);
+}
+.login-button{
+    display: block;
+    position: relative;
+    top: -20px;
+    padding: 10px 0;
+    width: 360px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(32, 32, 255);
+    margin: 0 auto;
+    color: white;
+    text-decoration: none;
+    font-weight:bold;
+    font-size: 20px;
+    cursor: pointer;
+    outline: none;
+
+}
+.login-button:hover{
+    background-color: rgb(70, 70, 255);
+}
+hr{
+    margin: 15px;
+    opacity:.4;
+}
+.new-acc{
+    display: block;
+    margin: 25px auto;
+    font-family: Arial;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    background-color: rgb(15, 193, 15);
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+
+}
+.new-acc:hover{
+    background-color: rgb(9, 163, 9);
+}
+.bottom-sentence{
+    font-family: Arial;
+    font-size: 15px;
+}
+.create-page{
+    font-weight: bold;
+}
+.create-page:hover{
+    text-decoration: underline;
+}
+

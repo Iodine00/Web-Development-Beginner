@@ -1,0 +1,33 @@
+html{
+    font-size: 16px;
+}
+body{
+    background: antiquewhite;
+    font-size:24px;
+}
+h1{
+    color: tomato;
+    font-size: 5vw;
+    font-size: 1em;
+    font-size: 1rem;
+
+}
+#rgb{
+    background:rgb(20,199,89);
+    width: 20w;
+    height: 20vh;
+
+}
+#rgba{
+    background: rgba(200, 56, 189, 0.3);
+    
+}
+#hsl{
+    background: hsl(185, 75%, 55%);
+}
+#hsla{
+    background: hsla(270, 50%, 65%, 0.6);
+}
+#hex{
+    background: #c0062247;
+}
