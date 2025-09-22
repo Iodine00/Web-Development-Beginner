@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body onload="initializePage()">
+        <div>
+            <h1 class="fh1"> 
+                Wassup dont reload the page
+            </h1>
+            <button onclick="clicking()">Submit</button>
+            <p class="fp"
+                onmouseover="hoverMe()"
+                onmouseout="unhoverMe()"
+                onclick="colorChange()"> Hello</p>
+            <button onclick="changeWord()"> Click this if you wanna change that word</button>
+        </div>
+         <input class="input-value" type="text" placeholder="Type Something" 
+         onfocus="triggerFocus()" 
+         onblur="triggerBlur()"
+         oninput="triggerInput()"/>
+         <p class="value"> It will appear here</p>
+
+
+         <input type="text" placeholder="Enter Username" class="new-input" onchange="triggerOnchange()"/>
+        
+         <p class="onchange"> Save here</p>
+         <div>
+            <input id="login-username" placeholder="Enter Username"/><br/>
+            <input id="login-pass" type="password" placeholder="Enter Password"/><br/>
+            <button onclick="loginSystem()"> Log in</button>
+         </div>
+         <div>
+            <select id="select-country">
+                <option value="Ph">Philippines</option>
+                <option value="Ch">China</option>
+                <option value="Jp">Japan</option>
+
+            </select>
+           <!-- select>option*n  shortcut in select-->
+            <button onclick="choicesForms()" > Submit</button>
+         </div>
+         <div>
+            <input type="checkbox" id="checkbox"/>
+            <label for="checkbox">Agree to <a href="tutorialch.html" target="_blank" style="text-decoration:none;">terms and conditions</a></label>
+            <button onclick="checkForms()"> Submit</button>
+         </div>
+         <div> <!--Radio Button with event listener-->
+            <input id="smale" name="chooseSex" type="radio" value="Male"/>
+            <label for="smale"> Male</label>
+
+            <input id="sfemale" name="chooseSex" type="radio" value="Female"/>
+            <label for="sfemale">Female</label>
+            <button onclick="radioForms()"> Submit</button>
+         </div>
+    </body>
+    <script src="script.js"></script>
+</html>

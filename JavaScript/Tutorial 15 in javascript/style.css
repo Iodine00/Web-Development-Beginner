@@ -1,0 +1,49 @@
+body{
+    background-color: gold;
+}
+#form-container{
+    display: block;
+    padding: 20px;
+    width: 350px;
+    height: 125px;
+    margin: auto auto;
+    background-color: rgb(15,15,15);
+    color: white;
+   
+    border-radius: 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+#result-container{
+    display: block;
+    padding: 20px;
+    width: 350px;
+    height: 190px;
+    margin: 10px auto;
+    background-color: rgb(15,15,15);
+    color: white;
+
+
+    border-radius: 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+#form-container:hover {
+    background-color: rgb(30, 30, 60);
+    color: #ffd700;
+    cursor: pointer;
+}
+
+#form-container:active {
+    background-color: rgb(60, 30, 30);
+    color: #fffbe0;
+}
+#result-container:hover {
+    background-color: rgb(30, 30, 60);
+    color: #ffd700;
+    cursor: pointer;
+}
+
+#result-container:active {
+    background-color: rgb(60, 30, 30);
+    color: #fffbe0;
+}
